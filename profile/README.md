@@ -1,8 +1,15 @@
 ### QMint
 
-Quietly building efficient AI systems.
+Frontier models on local hardware.
 
 Independent research on low-bit quantization, SwiGLU scaling dynamics, and Per-Layer Embeddings for reasoning LLMs and sparse Mixture-of-Experts models.
+
+---
+
+#### Open Weights
+
+- **Qwen4-35B-A3B-GGUF** (Signal-Gain 3-bit MoE + zero-patch 1- & 2-bit native PLE, `17.27 GiB` 100% GPU in stock `llama.cpp`)  
+  Dec 2026 · [Hugging Face](https://huggingface.co/qmint-ai/Qwen4-35B-A3B-GGUF) · [Blog write-up](https://qmint.ai/blog/qwen4-35b-a3b-qmint.html)
 
 ---
 
@@ -16,4 +23,4 @@ Independent research on low-bit quantization, SwiGLU scaling dynamics, and Per-L
 
 ---
 
-[qmint.ai](https://qmint.ai) · [hello@qmint.ai](mailto:hello@qmint.ai)
+[qmint.ai](https://qmint.ai) · [Hugging Face](https://huggingface.co/qmint-ai) · [X (@qmint_ai)](https://x.com/qmint_ai) · [hello@qmint.ai](mailto:hello@qmint.ai)
